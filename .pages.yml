@@ -17,7 +17,7 @@ content:
         type: text
       - name: code
         label: Luau Code
-        type: code
+        type: string
       - name: category
         label: Category
         type: string
