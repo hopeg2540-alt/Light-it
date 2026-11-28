@@ -16,7 +16,7 @@ content:
       - name: description
         label: Description
         type: text
-      - name: code
+      -  type: text
         label: Luau Code
         type: code
       - name: category
