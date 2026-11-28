@@ -1,1 +1,41 @@
 
+
+media: media
+
+content:
+  - name: scripts
+    label: Roblox Scripts
+    type: collection
+    path: content/scripts
+    format: json
+    filename: "{primary}.json"
+    fields:
+      - name: title
+        label: Script Name
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: code
+        label: Luau Code
+        type: code
+      - name: category
+        label: Category
+        type: string
+
+  - name: news
+    label: Roblox News
+    type: collection
+    path: content/news
+    format: json
+    filename: "{primary}.json"
+    fields:
+      - name: title
+        label: News Title
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: source
+        label: Source Link
+        type: string
